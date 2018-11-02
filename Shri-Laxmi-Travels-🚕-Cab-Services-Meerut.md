@@ -67,10 +67,10 @@ Some Other Links
 
 Meerut to delhi airport cab | Meerut to Kanpur taxi | Meerut to Lucknow taxi | Meerut to Punjab cab 
 
-Ola cab Meerut | Ola in Meerut | [tempotraveller in meerut](https://goo.gl/maps/oaNRGcuU3L52) | Car on rent Meerut | Meerut travels 
+Ola cab Meerut | Ola in Meerut | [tempotraveller in meerut](https://goo.gl/maps/oaNRGcuU3L52) | Car on rent Meerut | [Meerut travel agency](https://www.superkingads.in/shri-laxmi-travels-meerut-i21008) 
 
 Travel agent Meerut | Travel agencies in Meerut | Travel Operator Meerut | [meerut taxi stand](https://goo.gl/maps/oaNRGcuU3L52) | Taxi in Meerut
 
-Online taxi booking Meerut | Online cab booking in Meerut | Taxi service in Meerut | Delhi to Meerut taxi
+Online [taxi booking meerut](https://slashdot.org/submission/8795576/shri-laxmi-travels-taxi-service-meerut) | Online cab booking in Meerut | [Taxi service in Meerut](https://www.tradeindia.com/Seller-21063420-Shri-Laxmi-Travels-Meerut/) | Delhi to Meerut taxi
 
-Cab service Meerut | Tour and travels Meerut | Innova taxi Meerut | Luxury taxi booking Meerut | Travel agency
+[cab service meerut](https://india.oodle.com/services/view/taxi-service-booking-in-meerut-shri-laxmi-travels/5081963550-meerut-up/?k=5574f1f81bc7177e&cm_mmc=Email-_-Post-_-NA-_-ListingLive) | Tour and travels Meerut | Innova taxi Meerut | Luxury taxi booking Meerut | Travel agency
